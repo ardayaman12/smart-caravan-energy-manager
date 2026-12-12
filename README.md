@@ -2,7 +2,7 @@
 
 A FreeRTOS-based energy manager for off-grid systems such as caravans and solar setups. Instead of cutting all power when the battery gets low, it **sheds loads step by step according to a user-defined priority order**, so critical devices like the fridge stay powered the longest and the battery is protected from deep discharge.
 
-Developed as a course project for **EEE 4236 Embedded Systems** (Manisa Celal Bayar University) on a **Deneyap Kart v1 (ESP32-WROVER-E)**.
+ on a **Deneyap Kart v1 (ESP32-WROVER-E)**.
 
 ![Web control panel](docs/web_panel.png)
 *Web control panel served by the board at 192.168.4.1. The potentiometer is at its minimum position (0 % battery), so the system is in critical mode and all outlets are shed.*
